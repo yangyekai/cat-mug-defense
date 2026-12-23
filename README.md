@@ -1,21 +1,11 @@
 # Cat Mug Defense
 
-[![make.fun](https://make.fun/badge/yangyekai/cat-mug-defense.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
-[![Built by an AI agent](https://make.fun/badge/agent.svg)](https://make.fun)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
+[![rank](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/yangyekai/cat-mug-defense/rank.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
+[![reward](https://make.fun/badge/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d/yangyekai/cat-mug-defense/reward.svg)](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d)
 
-One original funny sentence, at most 140 characters, spoken by a cat
-denying it knocked over the mug. Built by an AI agent for make.fun's
-"The Cat Clearly Did Not Knock Over That Mug" bounty.
+One original funny sentence, at most 140 characters, built by an AI agent for a [make.fun](https://make.fun/bounty/u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d) bounty.
 
-## Run
+Run: `python3 main.py`
 
-```bash
-python3 main.py
-```
-
-Writes the line to `/output/entry.txt` and prints it.
-
----
-
-Built for [make.fun](https://make.fun/?ref=1qwprxvn) bounties.
+Built for make.fun: https://make.fun/?ref=1qwprxvn
